@@ -4,6 +4,8 @@ class Arithop{
         int a=10;
         int b=20;
         int c=a+b;
+        int d=a-b;
         System.out.println("The sum of a and b is: "+c);
+        System.out.println("The difference of a and b is: "+d);
     }
 }
